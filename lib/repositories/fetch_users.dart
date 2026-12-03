@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:dio/dio.dart';
 
 import '../models/user.dart';
@@ -9,6 +11,8 @@ Future<List<User>> fetchUsers() async {
     );
 
     final List userList = response.data;
+
+    log(userList.toString());
 
     final users = [for (final user in userList) User.fromJson(user)];
 

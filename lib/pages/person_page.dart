@@ -13,7 +13,7 @@ class PersonPage extends StatelessWidget {
     );
 
     final person2 = person.copyWith(name: "Elisomar");
-    
+
     return Scaffold(
       appBar: AppBar(title: Text(person.name)),
       body: Container(),

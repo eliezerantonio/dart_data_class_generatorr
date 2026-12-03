@@ -12,7 +12,7 @@ class CustomButton extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: 5.0),
       child: FilledButton(
         onPressed: () {
-          MaterialPageRoute(builder: (_) => child);
+          Navigator.push(context, MaterialPageRoute(builder: (_) => child));
         },
         child: Text(title, style: TextStyle(fontSize: 18)),
       ),

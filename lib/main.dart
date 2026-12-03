@@ -1,4 +1,5 @@
 import 'package:dart_data_class_generatorr/models/custom_button.dart';
+import 'package:dart_data_class_generatorr/pages/users_list_page.dart';
 import 'package:flutter/material.dart';
 
 import 'pages/person_page.dart';
@@ -29,13 +30,13 @@ class MyHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            CustomButton(title: "Person", child: PersonPage()),
 
-        
-        child: ListView(
-          
-          padding: EdgeInsets.all(20),
-
-          children: [CustomButton(title: "Person", child: PersonPage()),],
+            CustomButton(title: "Users", child: UsersListPage()),
+          ],
         ),
       ),
     );
